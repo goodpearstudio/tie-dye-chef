@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Tie Dyed Chef | Food cart in downtown Eugene, Oregon</title>
+<meta name="description" content="Scratch-made comfort food in downtown Eugene. BBQ sandwiches, burgers, breakfast and thick homemade milkshakes at 61 W 8th Ave.">
+<meta name="theme-color" content="#ffffff">
+<style>
+:root{
+  --paper:#fff;
+  --ink:#17141a;
+  --quiet:#5d5863;
+  --line:#dedbe1;
+  --magenta:#c8106e;
+  --orange:#ff7a1a;
+  --blue:#1557e0;
+  --gutter:20px;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:400 1rem/1.5 var(--sans);
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(77px + env(safe-area-inset-bottom));
+}
+h1,h2,h3,p,ul,dl,dd,address{margin:0;padding:0}
+ul{list-style:none}
+address{font-style:normal}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:100%;max-width:1248px;margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:52px;padding:0 26px;border-radius:999px;
+  border:1px solid var(--ink);
+  font-weight:600;font-size:1rem;line-height:1.1;text-decoration:none;white-space:nowrap;
+  transition:background-color .18s,color .18s,border-color .18s;
+}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.main{background:var(--magenta);border-color:var(--magenta);color:#fff}
+.btn.main:hover{background:#a30b59;border-color:#a30b59}
+
+/* First screen */
+.hero{position:relative;overflow:hidden;padding-bottom:56px}
+.bar{position:absolute;top:22px;left:0;right:0;z-index:1;pointer-events:none}
+.bar p{font-size:.875rem;line-height:1.4;color:var(--quiet)}
+.bar p span{display:block}
+.bar nav{display:none}
+.swirl{
+  --s:min(80vw,32vh);
+  display:block;width:var(--s);height:var(--s);
+  margin:16px -16vw 0 auto;
+}
+@supports (height:1svh){.swirl{--s:min(80vw,34svh)}}
+h1{
+  font-size:clamp(3.2rem,17.6vw,6.4rem);
+  font-weight:750;line-height:.9;letter-spacing:-.05em;
+  margin-top:20px;margin-left:-.04em;
+}
+h1 span{display:block}
+.lead{font-size:1.1875rem;line-height:1.4;margin-top:16px;color:var(--quiet);max-width:22em}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.actions .main{grid-column:1/-1}
+.hero .btn{padding:0 14px}
+
+/* Sections */
+section{padding:72px 0}
+section .wrap{position:relative}
+h2{font-size:clamp(2.25rem,5vw,3.75rem);font-weight:700;line-height:1;letter-spacing:-.04em}
+
+/* Menu */
+.menu{padding-top:40px}
+.groups{margin-top:40px;display:grid;gap:52px}
+.group h3{
+  font-size:1rem;font-weight:650;line-height:1.3;
+  padding-top:18px;position:relative;border-top:1px solid var(--ink);
+}
+.group h3::before{
+  content:"";position:absolute;top:-3px;left:0;width:48px;height:5px;background:var(--c);
+}
+.group ul{margin-top:18px}
+.group li{
+  font-family:var(--serif);font-size:1.5rem;line-height:1.25;letter-spacing:-.01em;
+  padding:13px 0;
+}
+.group li + li{border-top:1px solid var(--line)}
+.group small{
+  display:block;margin-top:5px;
+  font-family:var(--sans);font-size:.9375rem;line-height:1.45;letter-spacing:0;color:var(--quiet);
+}
+.more{margin-top:44px}
+
+/* Hours */
+.hours dl{margin-top:32px;border-top:1px solid var(--ink)}
+.hours dl div{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+}
+.hours dt{font-size:1.0625rem;color:var(--quiet)}
+.hours dd{
+  font-size:clamp(1.625rem,4.4vw,3.25rem);font-weight:650;line-height:1.1;letter-spacing:-.035em;
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.hours .shut dd{color:var(--quiet);font-weight:400}
+
+/* Find us */
+.find address{
+  margin-top:32px;
+  font-size:clamp(2.5rem,10.6vw,7.25rem);font-weight:750;line-height:.95;letter-spacing:-.05em;
+}
+.find address span{display:block}
+.find address .city{color:var(--magenta)}
+.where{margin-top:32px;padding-top:20px;border-top:1px solid var(--ink);display:grid;gap:26px}
+.where p{font-size:1.1875rem;line-height:1.45;max-width:24em}
+.where p + p{color:var(--quiet)}
+.where .btn{width:100%}
+
+/* Footer */
+footer{font-size:.9375rem;color:var(--quiet)}
+footer .wrap{display:grid;gap:4px;padding-top:24px;padding-bottom:28px}
+footer strong{color:var(--ink);font-weight:650}
+.dyes{
+  height:6px;
+  background:linear-gradient(90deg,#ffd21f 0 16.66%,#ff7a1a 0 33.33%,#e8176b 0 50%,#8b1fc9 0 66.66%,#1557e0 0 83.33%,#00afa5 0);
+}
+
+/* Phone call bar */
+.callbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:5;
+  padding:12px var(--gutter) calc(12px + env(safe-area-inset-bottom));
+  background:#fff;border-top:1px solid var(--line);
+}
+.callbar .btn{width:100%;background:var(--ink);color:#fff}
+
+@media (min-width:760px){
+  :root{--gutter:32px}
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .hero{
+    --s:min(50vw,760px,84vh);
+    min-height:calc(var(--s) + 48px);
+    display:flex;flex-direction:column;justify-content:center;
+    padding:96px 0 72px;
+  }
+  .bar{top:28px;pointer-events:auto}
+  .bar .wrap{display:flex;gap:40px;align-items:baseline}
+  .bar p span{display:inline}
+  .bar p span + span::before{content:"in "}
+  .bar nav{display:flex;gap:24px;font-size:.875rem}
+  .bar nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+  .bar nav a:hover{border-color:currentColor}
+  .swirl{position:absolute;top:24px;right:-8vw;margin:0;width:var(--s);height:var(--s)}
+  .copy{max-width:none}
+  .copy > *{max-width:48vw}
+  h1{font-size:clamp(4.5rem,10vw,8.5rem);margin-top:0}
+  .lead{font-size:1.3125rem;margin-top:28px}
+  .actions{display:flex;flex-wrap:wrap;margin-top:36px}
+  .hero .btn{padding:0 24px}
+  section{padding:112px 0}
+  .menu{padding-top:88px}
+  .groups{grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:64px}
+  .group li{font-size:clamp(1.375rem,2.1vw,1.75rem);padding:16px 0}
+  .more{margin-top:56px}
+  .hours .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+  .hours dl{grid-column:2/-1;margin-top:6px}
+  .hours dl div{padding:26px 0}
+  .where{grid-template-columns:repeat(3,1fr);gap:0 40px;align-items:start;margin-top:56px;padding-top:28px}
+  .where .btn{width:auto;justify-self:end}
+  footer .wrap{grid-template-columns:repeat(3,1fr);gap:0 40px;padding-top:28px;padding-bottom:32px}
+  footer .wrap > :last-child{text-align:right}
+}
+@media (prefers-reduced-motion:no-preference){
+  .swirl{animation:settle 1.6s cubic-bezier(.16,.8,.24,1) both}
+  @keyframes settle{from{transform:rotate(-38deg) scale(.92);opacity:0}to{transform:none;opacity:1}}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body><div style="all:initial;display:block;padding:12px 16px;background:#111;color:#fff;font:600 14px/20px system-ui,sans-serif;text-align:center">Concept demo, not the official site of The Tie Dyed Chef.</div>
+
+<header class="hero">
+  <div class="bar">
+    <div class="wrap">
+      <p><span>Food cart </span><span>Eugene, Oregon</span></p>
+      <nav aria-label="Page sections">
+        <a href="#menu">Menu</a>
+        <a href="#hours">Hours</a>
+        <a href="#find">Find us</a>
+      </nav>
+    </div>
+  </div>
+
+  <svg class="swirl" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="w" d="M0 0L14 0C15.9 3.7 16.7 9 14.8 14.8C12.9 20.7 8.1 27 0 31.1C-8.1 35.2 -19.8 37 -32.7 32.7C-45.6 28.4 -59.8 18.1 -69 0C-78.2 -18.1 -82 -44 -72.7 -72.7C-63.4 -101.4 -40.1 -132.8 0 -153.2C40.1 -173.6 97.6 -182.2 161.4 -161.4C225.2 -140.6 294.8 -89.1 340 0A340 340 0 0 1 294.4 170C299.9 70.2 265.3 -9.2 220.5 -59.1C175.6 -109 121.5 -130.2 76.6 -132.7C31.7 -135.1 -4.2 -119.5 -26.6 -99.4C-49 -79.1 -58.6 -54.8 -59.8 -34.5C-60.9 -14.2 -53.7 1.8 -44.7 11.9C-35.6 22.1 -24.6 26.4 -15.6 26.9C-6.5 27.5 .8 24.4 5.4 20.2C10 16.2 11.9 11.2 12.1 7Z"/>
+      <clipPath id="round"><circle r="299"/></clipPath>
+      <filter id="dye" filterUnits="userSpaceOnUse" x="-345" y="-345" width="690" height="690" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency=".017" numOctaves="5" seed="8" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="58" xChannelSelector="R" yChannelSelector="G" result="d"/>
+        <feGaussianBlur in="d" stdDeviation="1.3" result="b"/>
+        <feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="4" seed="3" result="m"/>
+        <feColorMatrix in="m" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  2.4 0 0 0 -1.2" result="f"/>
+        <feComposite in="f" in2="b" operator="in" result="fade"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="fade"/></feMerge>
+      </filter>
+    </defs>
+    <g clip-path="url(#round)">
+      <g filter="url(#dye)">
+        <circle r="340" fill="#ffd21f"/>
+        <use href="#w" fill="#ffd21f"/>
+        <use href="#w" transform="rotate(14)" fill="#ff9a0f"/>
+        <use href="#w" transform="rotate(26)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(30)" fill="#ff5a1f"/>
+        <use href="#w" transform="rotate(44)" fill="#ee1c5b"/>
+        <use href="#w" transform="rotate(58)" fill="#d4118f"/>
+        <use href="#w" transform="rotate(71)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(75)" fill="#8b1fc9"/>
+        <use href="#w" transform="rotate(90)" fill="#4a28c4"/>
+        <use href="#w" transform="rotate(104)" fill="#1557e0"/>
+        <use href="#w" transform="rotate(118)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(121)" fill="#0093d9"/>
+        <use href="#w" transform="rotate(136)" fill="#00afa5"/>
+        <use href="#w" transform="rotate(150)" fill="#2dbe6a"/>
+        <use href="#w" transform="rotate(162)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(166)" fill="#c9dc2b"/>
+        <use href="#w" transform="rotate(178)" fill="#ffd21f"/>
+        <use href="#w" transform="rotate(192)" fill="#ff9a0f"/>
+        <use href="#w" transform="rotate(206)" fill="#ff4f2b"/>
+        <use href="#w" transform="rotate(218)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(222)" fill="#e8176b"/>
+        <use href="#w" transform="rotate(238)" fill="#b316a8"/>
+        <use href="#w" transform="rotate(252)" fill="#6a22cc"/>
+        <use href="#w" transform="rotate(265)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(269)" fill="#2b3bd6"/>
+        <use href="#w" transform="rotate(284)" fill="#0f7be6"/>
+        <use href="#w" transform="rotate(298)" fill="#00a9c4"/>
+        <use href="#w" transform="rotate(311)" fill="#fffaf0"/>
+        <use href="#w" transform="rotate(315)" fill="#12b588"/>
+        <use href="#w" transform="rotate(332)" fill="#b5d631"/>
+        <use href="#w" transform="rotate(345)" fill="#ffd21f"/>
+      </g>
+    </g>
+  </svg>
+
+  <div class="wrap copy">
+    <h1><span>The Tie </span><span>Dyed Chef</span></h1>
+    <p class="lead">Scratch-made comfort food in downtown Eugene</p>
+    <div class="actions">
+      <a class="btn main" href="https://microsite.talech.com/ordering/THE-TIE-DYED-CHEF-EUGENE-OR/Elyjp9rMn3QYMP1v">Order online</a>
+      <a class="btn" href="tel:+14582104130">Call</a>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=61+W+8th+Ave%2C+Eugene%2C+OR+97401">Get directions</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <h2>Menu highlights</h2>
+      <div class="groups">
+        <div class="group" style="--c:var(--magenta)">
+          <h3>BBQ &amp; Sandwiches</h3>
+          <ul>
+            <li>Brisket, pulled pork or pulled chicken sandwich<small>Typically served with slaw and a side</small></li>
+            <li>Reuben</li>
+            <li>Patty melt</li>
+          </ul>
+        </div>
+        <div class="group" style="--c:var(--orange)">
+          <h3>Burgers &amp; Breakfast</h3>
+          <ul>
+            <li>1/3 lb burgers<small>Including a Mushroom Swiss option</small></li>
+            <li>Biscuits and sausage gravy</li>
+            <li>Egg and hashbrown plates</li>
+          </ul>
+        </div>
+        <div class="group" style="--c:var(--blue)">
+          <h3>Sides &amp; Shakes</h3>
+          <ul>
+            <li>Thick homemade milkshakes<small>In multiple flavors</small></li>
+            <li>Potato salad</li>
+            <li>Macaroni salad</li>
+            <li>Baked beans</li>
+          </ul>
+        </div>
+      </div>
+      <p class="more"><a class="btn" href="https://microsite.talech.com/ordering/THE-TIE-DYED-CHEF-EUGENE-OR/Elyjp9rMn3QYMP1v">Order online</a></p>
+    </div>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <h2>Hours</h2>
+      <dl>
+        <div><dt>Monday to Friday</dt><dd>11 AM–4 PM</dd></div>
+        <div><dt>Saturday</dt><dd>12–5 PM</dd></div>
+        <div class="shut"><dt>Sunday</dt><dd>Closed</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="wrap">
+      <h2>Where to find us</h2>
+      <address><span>61 W 8th Ave, </span><span class="city">Eugene, OR 97401</span></address>
+      <div class="where">
+        <p>In the food cart lot near the corner of 8th and Olive</p>
+        <p>Pet-friendly</p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=61+W+8th+Ave%2C+Eugene%2C+OR+97401">Get directions</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="dyes"></div>
+  <div class="wrap">
+    <strong>The Tie Dyed Chef</strong>
+    <span>61 W 8th Ave, Eugene, OR 97401</span>
+    <span><a href="tel:+14582104130">(458) 210-4130</a></span>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn" href="tel:+14582104130">Call (458) 210-4130</a></div>
+
+<!--
+FACT CHECK LIST (remove before publishing)
+
+Every fact below comes from the brief. The brief gives its sources as one
+group, not fact by fact, and none of the links were opened while building
+this page. Check each fact against the sources at the bottom.
+
+1. Name: The Tie Dyed Chef. Brief, "Name".
+2. Food cart in downtown Eugene, Oregon. Brief, "Category", "Town", "Services and facts".
+3. Scratch-made comfort food. Brief, "Services and facts" and the requested tagline.
+4. Brisket, pulled pork and pulled chicken sandwiches, typically with slaw and a side. Brief, "BBQ & Sandwiches".
+5. Reubens and patty melts. Brief, "BBQ & Sandwiches".
+6. 1/3 lb burgers, including Mushroom Swiss. Brief, "Burgers & Breakfast".
+7. Biscuits and sausage gravy, egg and hashbrown plates. Brief, "Burgers & Breakfast".
+8. Thick homemade milkshakes in multiple flavors. Brief, "Sides & Shakes".
+9. Potato salad, macaroni salad, baked beans. Brief, "Sides & Shakes".
+10. Hours: Mon to Fri 11 AM to 4 PM, Sat 12 to 5 PM, Sun closed. Brief, "Opening hours".
+11. Address: 61 W 8th Ave, Eugene, OR 97401. Brief, "Address".
+12. Phone: (458) 210-4130. Brief, "Phone".
+13. Food cart lot near 8th and Olive, pet-friendly. Brief, "Atmosphere & Setup".
+14. Online ordering link. Brief, the Talech address below.
+
+Sources named in the brief:
+https://microsite.talech.com/ordering/THE-TIE-DYED-CHEF-EUGENE-OR/Elyjp9rMn3QYMP1v
+https://www.yelp.com/biz/the-tie-dyed-chef-eugene-2
+https://local.yahoo.com/info-242178621-the-tie-dyed-chef-eugene/
+https://restaurantguru.com/The-Tie-Died-Chef-Eugene
+
+MISSING, left off the page: social or DM link.
+
+The tie-dye swirl is an abstract drawing, not a photo or logo of the business.
+-->
+</body>
+</html>
